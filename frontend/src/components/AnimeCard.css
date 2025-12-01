@@ -1,0 +1,83 @@
+.anime-card {
+  position: relative;      /* kell a z-index-hez */
+  z-index: 10000;          /* minden elem fölé kerül */
+
+  width: 220px;
+  background: rgba(119, 183, 255, 0.3); /* átlátszó kék */
+  border: 2px solid rgba(47, 0, 255, 0.7);
+  padding: 8px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(30, 0, 255, 0.5);
+  margin: 10px;
+  text-align: center;
+  font-family: "Press Start 2P", cursive;
+  color: white;
+  backdrop-filter: blur(5px);
+}
+
+.anime-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  image-rendering: pixelated; /* retro hatás */
+  border: 2px solid #0026ff;
+}
+
+.anime-info p,
+.anime-info h3
+/*.anime-info h4*/ {
+  word-wrap: break-word;       /* hosszú szavak törése */
+  overflow-wrap: break-word;   /* kompatibilitás más böngészőkkel */
+  white-space: normal;         /* sortörés engedélyezése */
+  text-align: center;          /* középre igazítás */
+  margin: 14px 0;               /* kis margó a sorok között */
+}
+
+.anime-title {
+  font-size: 12px;
+  color: #1b0b10;
+  margin-bottom: 6px;
+
+  /* sortörés beállítása */
+  word-wrap: break-word;       /* hosszú szavak törése */
+  overflow-wrap: break-word;   /* kompatibilitás más böngészőkkel */
+  white-space: normal;         /* sortörés engedélyezése */
+  text-align: center;          /* opcionális, középre igazítás */
+}
+
+.anime-score {
+  font-size: 10px;
+  color: #15090c;
+}
+
+.anime-meta {
+  font-size: 10px;
+  color: #13060b;
+  margin: 2px 0;
+}
+
+.anime-list-container {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  z-index: 10000;
+}
+
+.anime-list {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  white-space: nowrap;
+  animation: scrollLoop 40s linear infinite;
+}
+
+@keyframes scrollLoop {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+

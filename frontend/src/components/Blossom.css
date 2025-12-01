@@ -1,0 +1,38 @@
+.blossom {
+  position: absolute;
+  z-index: 5;
+  animation-name: fall;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+.petal {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: pink;
+  border-radius: 0; /* kocka */
+  transform: translate(-50%, -50%);
+}
+
+.center {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background-color: red;
+  border-radius: 0; /* kocka */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(80vh);
+    opacity: 0;
+  }
+}
